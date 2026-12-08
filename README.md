@@ -1,52 +1,70 @@
-<div align="center">
+# Will Wang
 
-# Hi, I'm will wang 👋
+I make apps for iPhone, Apple Watch and Mac, and tools for the AI agents that write code with me.
 
-### Full-stack engineer · AI systems builder · Open-source contributor
+## Apps
 
-I build end-to-end products across web, backend, data, infrastructure, and AI agent systems.
+<table>
+<tr>
+<td width="96" valign="top"><a href="https://pocketcat.app"><img src="assets/maozai.png" width="80" alt="Maozai"></a></td>
+<td valign="top">
+<b>Maozai 猫在</b><br>
+A kitten on your iPhone and Apple Watch. It has a day of its own, and it keeps an eye on yours: hungry when you should eat, asleep when you should be.<br>
+<a href="https://apps.apple.com/us/app/maozai-virtual-pet-cat/id6822157747"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"></a>
+<a href="https://pocketcat.app"><img src="https://img.shields.io/badge/pocketcat.app-555555?style=flat-square" alt="pocketcat.app"></a>
+</td>
+</tr>
+<tr>
+<td width="96" valign="top"><a href="https://weivwang.github.io/laughline-site/"><img src="assets/laughline.png" width="80" alt="Laughline"></a></td>
+<td valign="top">
+<b>Laughline</b><br>
+Real smiles for iPhone Duo. The person in front sees a silly version of themselves on the outer screen, and the camera keeps the moment they crack.<br>
+<img src="https://img.shields.io/badge/App_Store-in_review-8E8E93?style=flat-square&logo=apple&logoColor=white" alt="App Store: in review">
+</td>
+</tr>
+<tr>
+<td width="96" valign="top"><a href="https://getpocketdesk.com"><img src="assets/pocketdesk.png" width="80" alt="PocketDesk"></a></td>
+<td valign="top">
+<b>PocketDesk</b><br>
+Your Mac on your iPhone or iPad, with the coding agents working on it. See which one needs you, read what it said, and reply, or take over the whole screen by touch.<br>
+<a href="https://getpocketdesk.com"><img src="https://img.shields.io/badge/getpocketdesk.com-555555?style=flat-square" alt="getpocketdesk.com"></a>
+</td>
+</tr>
+<tr>
+<td width="96" valign="top"><a href="https://github.com/weivwang/hearth"><img src="assets/hearth.png" width="80" alt="Hearth"></a></td>
+<td valign="top">
+<b>Hearth</b><br>
+A local desktop app for running coding agents on your Mac, with an iPhone companion for when you step away.<br>
+<a href="https://github.com/weivwang/hearth"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source"></a>
+</td>
+</tr>
+<tr>
+<td width="96" valign="top"><a href="https://loopcast.dev"><img src="assets/loopcast.png" width="80" alt="Loopcast"></a></td>
+<td valign="top">
+<b>Loopcast</b><br>
+An AI marketer for small app teams: a short video from your app every day, posted, measured, and improved.<br>
+<a href="https://loopcast.dev"><img src="https://img.shields.io/badge/loopcast.dev-555555?style=flat-square" alt="loopcast.dev"></a>
+</td>
+</tr>
+</table>
 
-[Blog](https://weivwang.github.io/) · [Repositories](https://github.com/weivwang?tab=repositories)
+## Tools for coding agents
 
-</div>
+- [**agent-loadguard**](https://github.com/weivwang/agent-loadguard): stops parallel coding agents from freezing your computer by queueing heavy commands for memory.
+- [**agentmop**](https://github.com/weivwang/agentmop): finds the files and processes your coding agents left behind, cleans them safely, restores them instantly.
+- [**traceweave**](https://github.com/weivwang/trace-wave): tracing for multi-agent systems, every model call and tool use in two lines of code. On [PyPI](https://pypi.org/project/traceweave/).
+- [**smart-hand**](https://github.com/weivwang/smart-hand): a robotic hand you move by voice, with a model reasoning about finger positions.
 
-## Experience
+## Open-source fixes
 
-- 🚀 **Now · Early-stage startup** — Building an AI-native collaboration product across frontend, backend, data, and infrastructure
-- 🛍️ **Apr 2025 – Jun 2026 · Tencent, WeChat Group (WXG)** — WeChat Mini Shop (微信小店)
-- 🖥️ **Jul 2023 – Mar 2025 · Tencent, QQ** — Desktop QQ and QQ Channels (QQ 频道)
-- 🎓 **2019 – 2023 · Wuhan University** — B.Eng. in Software Engineering
-- 📍 Based in Guangzhou, China
+- [openai/openai-node#2309](https://github.com/openai/openai-node/pull/2309): SSE streams with mixed `LF`, `CR` and `CRLF` line endings
+- [openai/openai-agents-python#4363](https://github.com/openai/openai-agents-python/pull/4363): parallel tool calls for tool-less and handoff-only agents
+- [MoonshotAI/kimi-code#2865](https://github.com/MoonshotAI/kimi-code/pull/2865): cache policies for content-hashed web assets
+- [multica-ai/multica#6775](https://github.com/multica-ai/multica/pull/6775): name-dispatching agent shims during executable resolution
 
-## What I'm building
+## Work
 
-| Project | What it does |
-| --- | --- |
-| [**traceweave**](https://github.com/weivwang/trace-wave) | Distributed tracing and observability for AI agents, with a Python SDK and terminal UI. Available on [PyPI](https://pypi.org/project/traceweave/). |
-| [**agentmop**](https://github.com/weivwang/agentmop) | A local-first Node.js CLI that finds, explains, and safely cleans files left behind by AI coding agents—with instant restore. |
-| [**smart-hand**](https://github.com/weivwang/smart-hand) | A voice-controlled robotic hand built with TypeScript, serial hardware integration, and LLM-based motion reasoning. |
-
-## Selected open-source contributions
-
-- [**MoonshotAI/kimi-code#2865**](https://github.com/MoonshotAI/kimi-code/pull/2865) — Added correct cache policies for content-hashed web assets, with route-level regression tests
-- [**openai/openai-node#2309**](https://github.com/openai/openai-node/pull/2309) — Fixed SSE streaming across mixed `LF`, `CR`, and `CRLF` line endings
-- [**multica-ai/multica#6775**](https://github.com/multica-ai/multica/pull/6775) — Preserved name-dispatching agent shims during executable resolution
-- [**openai/openai-agents-python#4363**](https://github.com/openai/openai-agents-python/pull/4363) — Corrected parallel tool-call forwarding for tool-less and handoff-only agents
-
-## Tech stack
-
-| | |
-| --- | --- |
-| **Web & client** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vue 3](https://img.shields.io/badge/Vue_3-42B883?style=flat-square&logo=vuedotjs&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![WeChat Mini Program](https://img.shields.io/badge/WeChat_Mini_Program-07C160?style=flat-square&logo=wechat&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Backend & data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **AI & agents** | ![Agent systems](https://img.shields.io/badge/Agent_Systems-7C3AED?style=flat-square) ![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-000000?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-4F46E5?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-111827?style=flat-square&logo=langfuse&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Mobile & embedded** | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Arduino / C++](https://img.shields.io/badge/Arduino_/_C++-00878F?style=flat-square&logo=arduino&logoColor=white) |
-| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![Volcengine](https://img.shields.io/badge/Volcengine-1664FF?style=flat-square&logoColor=white) |
-
-<div align="center">
-
-### Let's build thoughtful, dependable software—from product surfaces to the systems behind them.
-
-![Profile views](https://komarev.com/ghpvc/?username=weivwang&style=flat-square&color=3178C6)
-
-</div>
+- **Now**: early-stage startup, building an AI-native collaboration product
+- **2025–2026**: Tencent WeChat, WeChat Mini Shop
+- **2023–2025**: Tencent QQ, Desktop QQ and QQ Channels
+- **2019–2023**: Wuhan University, B.Eng. in Software Engineering
