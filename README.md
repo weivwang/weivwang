@@ -19,7 +19,8 @@ A kitten on your iPhone and Apple Watch. It has a day of its own, and it keeps a
 <td valign="top">
 <b>Laughline</b><br>
 Real smiles for iPhone Duo. The person in front sees a silly version of themselves on the outer screen, and the camera keeps the moment they crack.<br>
-<img src="https://img.shields.io/badge/App_Store-in_review-8E8E93?style=flat-square&logo=apple&logoColor=white" alt="App Store: in review">
+<a href="https://apps.apple.com/us/app/id6844509225"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"></a>
+<a href="https://weivwang.github.io/laughline-site/"><img src="https://img.shields.io/badge/Website-555555?style=flat-square" alt="Website"></a>
 </td>
 </tr>
 <tr>
